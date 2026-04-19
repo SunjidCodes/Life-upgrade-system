@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Quests</title>
+  <link rel="stylesheet" href="styles.css"/>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+<body>
+  <header>
+    <h1>Quest Management</h1>
+    <nav>
+      <a href="index.html">Dashboard</a>
+      <a href="quests.html">Quests</a>
+    </nav>
+  </header>
+  <main>
+    <section id="create-quest">
+      <h2>Create New Quest</h2>
+      <form id="quest-form">
+        <label>
+          Description:
+          <input type="text" id="quest-desc" required/>
+        </label>
+        <label>
+          Target Stat:
+          <select id="quest-stat">
+            <option value="Physical">Physical</option>
+            <option value="Intelligence">Intelligence</option>
+            <option value="Focus">Focus</option>
+            <option value="Will-power">Will-power</option>
+            <option value="Coding">Coding</option>
+            <option value="Presence">Presence</option>
+            <option value="Charisma">Charisma</option>
+            <option value="Confidence">Confidence</option>
+          </select>
+        </label>
+        <label>
+          EXP Reward:
+          <input type="number" id="quest-exp" min="1" required/>
+        </label>
+        <button type="submit">Add Quest</button>
+      </form>
+    </section>
+    <section id="active-quests">
+      <h2>Active Quests</h2>
+      <div id="quests-container"></div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

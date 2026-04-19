@@ -1,0 +1,241 @@
+/* Base Reset & Body */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(to bottom right, #0f2027, #203a43, #2c5364);
+  color: #ed9c9c;
+  min-height: 100vh;
+  padding: 20px;
+  
+}
+
+/* Header */
+header {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  padding: 1em 2em;
+  margin-bottom: 20px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+header h1 {
+  margin-bottom: 0.5em;
+  font-size: 2rem;
+}
+
+nav a {
+  margin: 0 1em;
+  text-decoration: none;
+  color: #00d9ff;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #fff;
+}
+
+/* Section Titles */
+section h2 {
+  margin-bottom: 1em;
+  font-size: 1.5rem;
+}
+
+/* Stats + Quests Layout */
+#stats-container, #quests-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5em;
+  justify-content: center;
+}
+
+/* Stat / Quest Card Base Style */
+.stat-card, .quest-card {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 1em;
+  width: 220px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+  transition: transform 0.2s ease;
+  position: relative;
+}
+
+.stat-card:hover, .quest-card:hover {
+  transform: scale(1.03);
+}
+
+/* Progress Bar */
+.progress-bar {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 10px;
+  overflow: hidden;
+  height: 14px;
+  margin-top: 0.5em;
+}
+
+.progress-fill {
+  background: linear-gradient(to right, #00c6ff, #0072ff);
+  height: 100%;
+  width: 0%;
+  transition: width 0.4s ease-in-out;
+}
+
+/* Level Up Animation */
+.level-up-msg {
+  color: #ffeb3b;
+  font-weight: bold;
+  font-size: 1.2em;
+  animation: levelUpAnim 2s ease-in-out;
+  opacity: 0;
+  text-align: center;
+  position: absolute;
+  top: 5px;
+  left: 0;
+  right: 0;
+}
+
+@keyframes levelUpAnim {
+  0% {
+    opacity: 0;
+    transform: scale(0.5);
+  }
+  25% {
+    opacity: 1;
+    transform: scale(1.3);
+  }
+  75% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+}
+
+/* Quest Form */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8em;
+  max-width: 300px;
+  margin: auto;
+}
+
+form input, form select, form button {
+  padding: 0.6em;
+  border: none;
+  border-radius: 10px;
+  font-size: 1em;
+}
+
+form input, form select {
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  backdrop-filter: blur(5px);
+}
+
+form button {
+  background: linear-gradient(to right, #00d9ff, #005bea);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+form button:hover {
+  background: linear-gradient(to right, #00d4ff, #0081eb);
+}
+
+/* Buttons in Quest Cards */
+.quest-card button {
+  margin: 0.3em 0.3em 0 0;
+  padding: 0.4em 0.8em;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  font-weight: bold;
+  transition: background 0.2s;
+}
+
+.quest-card button:hover {
+  background: rgba(255, 255, 255, 0.4);
+}
+
+/* CSS for Progress Bar */
+.progress-bar {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 10px;
+  overflow: hidden;
+  height: 14px;
+  margin-top: 0.5em;
+}
+
+.progress-fill {
+  background: linear-gradient(to right, #00c6ff, #0072ff);
+  height: 100%;
+  width: 0%;
+  transition: width 0.4s ease-in-out;
+}
+
+/* Level Up Animation */
+@keyframes levelUpAnim {
+  0% {
+    opacity: 0;
+    transform: scale(0.5);
+  }
+  25% {
+    opacity: 1;
+    transform: scale(1.3);
+  }
+  75% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+}
+
+.level-up-msg {
+  color: #ffeb3b;
+  font-weight: bold;
+  font-size: 1.2em;
+  animation: levelUpAnim 2s ease-in-out;
+  opacity: 0;
+  text-align: center;
+  position: absolute;
+  top: 5px;
+  left: 0;
+  right: 0;
+}
+
+/* Glassmorphism Effect */
+.stat-card {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 1em;
+  width: 220px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+  transition: transform 0.2s ease;
+  position: relative;
+}
+
+.achievement-label {
+  color: gold;
+  font-size: 0.9em;
+  font-weight: bold;
+  margin-left: 0.5em;
+}
