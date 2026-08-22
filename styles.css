@@ -128,6 +128,7 @@ form {
   gap: 0.8em;
   max-width: 300px;
   margin: auto;
+  color: black;
 }
 
 form input, form select, form button {
